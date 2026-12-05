@@ -14,7 +14,7 @@ This repository contains **only the SAHT-DOM algorithm architecture, signal-proc
 | Benchmark | Sampling Rate & Modalities | Official Public Source |
 | :--- | :--- | :--- |
 | **XJTU-SY Bearing Datasets** | 25.6 kHz · 2 orthogonal accelerometers · 15 RTF bearings · 3 operating conditions | https://biaowang.tech/xjtu-sy-bearing-datasets/ |
-| **LDM-UPB Multi-Modal Bearing Dataset** | 64–128 kHz · Front/Rear vibration + housing temperature & load · 15 confirmed RTF bearings | https://zenodo.org/ (Paderborn University LDM Run-to-Failure Bearing Benchmark) |
+| **LDM-UPB Multi-Modal Bearing Dataset** | 64–128 kHz · Front/Rear vibration + housing temperature & load · 15 confirmed RTF bearings | https://doi.org/10.5281/zenodo.10868257 |
 | **IEEE PHM 2012 PRONOSTIA** *(Supplementary Reference)* | 25.6 kHz · 2 orthogonal accelerometers · 17 RTF bearings (Official 4/2/11 split) | https://www.femto-st.fr/en/Department-of-applied-mechanics/AS2M/Research-groups/PHM/IEEE-PHM-2012-Data-challenge |
 
 ## 3. De-Identified Industrial Validation Benchmarks
